@@ -1,0 +1,43 @@
+{
+ "source": {
+  "name": "Hand-drawn approximate seam between the Eastern and Western Interconnections (ERCOT = ISO shape)",
+  "url": null,
+  "license": "n/a",
+  "downloaded": "2026-11-29"
+ },
+ "note": "Approximate.",
+ "seam": [
+  [
+   -104.05,
+   49
+  ],
+  [
+   -104.05,
+   45
+  ],
+  [
+   -104.05,
+   41
+  ],
+  [
+   -102.05,
+   40
+  ],
+  [
+   -102.05,
+   36.5
+  ],
+  [
+   -103.05,
+   36.5
+  ],
+  [
+   -103.05,
+   32
+  ],
+  [
+   -106.5,
+   32
+  ]
+ ]
+}

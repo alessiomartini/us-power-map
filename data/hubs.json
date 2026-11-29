@@ -1,0 +1,191 @@
+{
+ "source": {
+  "name": "Hand-written list of trading hubs; positions are approximate (chosen for map display, not surveyed)",
+  "url": null,
+  "license": "n/a",
+  "downloaded": "2026-11-29"
+ },
+ "note": "Hub positions are approximate.",
+ "hubs": [
+  {
+   "id": "pjm-west",
+   "name": "PJM West",
+   "iso": "PJM",
+   "lat": 40.0,
+   "lon": -79.0,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "ercot-north",
+   "name": "ERCOT North",
+   "iso": "ERCOT",
+   "lat": 32.8,
+   "lon": -97.0,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "ercot-houston",
+   "name": "ERCOT Houston",
+   "iso": "ERCOT",
+   "lat": 29.8,
+   "lon": -95.4,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "ercot-west",
+   "name": "ERCOT West",
+   "iso": "ERCOT",
+   "lat": 31.9,
+   "lon": -102.1,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "ercot-south",
+   "name": "ERCOT South",
+   "iso": "ERCOT",
+   "lat": 29.0,
+   "lon": -98.5,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "miso-indiana-hub",
+   "name": "MISO Indiana Hub",
+   "iso": "MISO",
+   "lat": 39.8,
+   "lon": -86.2,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "caiso-sp15",
+   "name": "CAISO SP15",
+   "iso": "CAISO",
+   "lat": 34.2,
+   "lon": -118.0,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "caiso-np15",
+   "name": "CAISO NP15",
+   "iso": "CAISO",
+   "lat": 37.8,
+   "lon": -121.5,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "nyiso-zone-j",
+   "name": "NYISO Zone J",
+   "iso": "NYISO",
+   "lat": 40.7,
+   "lon": -74.0,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "nyiso-zone-g",
+   "name": "NYISO Zone G",
+   "iso": "NYISO",
+   "lat": 41.5,
+   "lon": -74.0,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "iso-ne-mass-hub",
+   "name": "ISO-NE Mass Hub",
+   "iso": "ISONE",
+   "lat": 42.3,
+   "lon": -71.8,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "spp-north",
+   "name": "SPP North",
+   "iso": "SPP",
+   "lat": 38.5,
+   "lon": -97.5,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "spp-south",
+   "name": "SPP South",
+   "iso": "SPP",
+   "lat": 35.5,
+   "lon": -97.5,
+   "bilateral": false,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "mid-c",
+   "name": "Mid-C",
+   "iso": "BILATERAL",
+   "lat": 46.0,
+   "lon": -119.5,
+   "bilateral": true,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  },
+  {
+   "id": "palo-verde",
+   "name": "Palo Verde",
+   "iso": "BILATERAL",
+   "lat": 33.4,
+   "lon": -112.9,
+   "bilateral": true,
+   "price": null,
+   "price_unit": "$/MWh",
+   "price_date": null,
+   "price_source": null
+  }
+ ]
+}
