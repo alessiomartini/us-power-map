@@ -26,5 +26,6 @@
 
 ## Log
 
+- 2026-12-24: note widget 2.1: only the Feedback button stays on the page, the links to the personal site are inside its panel; more room under the footer so the button does not cover it
 - 2026-11-29: paused; work continues in notebooks-ercot-power-market.
 - 2026-11-29: chunk 1 built (map, hubs, seam, sources footer, feedback widget).
